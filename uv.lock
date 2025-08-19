@@ -2578,6 +2578,7 @@ dependencies = [
     { name = "jupyter" },
     { name = "librosa" },
     { name = "matplotlib" },
+    { name = "soundfile" },
 ]
 
 [package.metadata]
@@ -2585,6 +2586,7 @@ requires-dist = [
     { name = "jupyter", specifier = ">=1.1.1" },
     { name = "librosa", specifier = ">=0.11.0" },
     { name = "matplotlib", specifier = ">=3.10.5" },
+    { name = "soundfile", specifier = ">=0.13.1" },
 ]
 
 [[package]]

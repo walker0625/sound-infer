@@ -8,4 +8,5 @@ dependencies = [
     "jupyter>=1.1.1",
     "librosa>=0.11.0",
     "matplotlib>=3.10.5",
+    "soundfile>=0.13.1",
 ]
